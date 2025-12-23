@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Form</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+</head>
+<body class="bg-light">
+
+<div class="container my-5">
+    <h1 class="text-center mb-4">Application Form</h1>
+
+    <form class=" p-4 ">
+
+        <h5 class="mb-3">General Questions</h5>
+
+        <div class="mb-3">
+            <label class="form-label">Proposed Insured's Name</label>
+            <input type="text" class="form-control text-uppercase">
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label class="form-label">Birth Date</label>
+                <input type="date" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">Gender</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="gender">
+                    <label class="form-check-label">Male</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="gender">
+                    <label class="form-check-label">Female</label>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Passport No</label>
+                <input type="text" class="form-control">
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label class="form-label">ID Number</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Social Security Number</label>
+                <input type="text" class="form-control">
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Status</label><br>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="status">
+                <label class="form-check-label">Single</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="status">
+                <label class="form-check-label">Married</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="status">
+                <label class="form-check-label">Divorced</label>
+            </div>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <label class="form-label">Occupation</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Are you a retiree?</label><br>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="retiree">
+                    <label class="form-check-label">Yes</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="retiree">
+                    <label class="form-check-label">No</label>
+                </div>
+            </div>
+        </div>
+
+        <h5 class="mb-3">Personal Details</h5>
+
+        <div class="mb-3">
+            <label class="form-label">Name of Beneficiary</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Bank Account / ID Number</label>
+            <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label">Beneficiary Bank Address</label>
+            <textarea class="form-control" rows="2"></textarea>
+        </div>
+
+        <h5 class="mb-3">Plan Choice</h5>
+
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <div class="border p-3 rounded">
+                    <input type="radio" name="plan"> <strong>PLAN A</strong><br>
+                    <small>Starting from $25 per week</small>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="border p-3 rounded">
+                    <input type="radio" name="plan"> <strong>PLAN B</strong><br>
+                    <small>Starting from $21 per week</small>
+                </div>
+            </div>
+        </div>
+
+        <h5 class="mb-3">The Policy</h5>
+
+        <div class="mb-3">
+            <label class="form-label">Payment Mode</label><br>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="payment">
+                <label class="form-check-label">Annual</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="payment">
+                <label class="form-check-label">Semi-Annual</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="payment">
+                <label class="form-check-label">Monthly</label>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Planned Premium ($)</label>
+            <input type="number" class="form-control">
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <label class="form-label">Signature</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Date</label>
+                <input type="date" class="form-control">
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-4 w-100">Submit Application</button>
+    </form>
+</div>
+
+</body>
+</html>
